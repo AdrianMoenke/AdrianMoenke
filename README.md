@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+![Bill Cipher](bill-cipher.gif)
+
 <!--
 **AdrianMoenke/AdrianMoenke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
