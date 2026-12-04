@@ -1,7 +1,5 @@
 <h1 align="center">Hello there! I'm Adrian! <img width="70px" src="bill-cipher.gif" alt="Bill Cipher"></h1>
 
-<h3 align="center"> Co-Founder @ <a href="https://olymplabs.io">Olymp Labs</a> | Master@STAR @ <a href="https://sap.com">SAP SE</a> </h3>
-
 <p align="center"><em>Stay Curious. Question Everything.</em></p>
 
 <p align="center">
@@ -10,19 +8,12 @@
   <a href="mailto:adrian@olymplabs.io"><img src="gemini-svg (5).svg" alt="Email"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/adrianmoenke">GitHub</a> •
-  <a href="https://www.linkedin.com/in/adrian-moenke/">LinkedIn</a> •
-  <a href="mailto:adrian@olymplabs.io">Email</a>
-</p>
-
 ---
 
 ### 💡 About Me
-- 🎓 Master's student in **Computer Science at KIT**, interested in Software Engineering, Full-Stack Development & Machine Learning.
-- 🛠 Passionate about building **user-focused applications, developer tools & intelligent automation**.
-- 🤖 Interested in **AI agents, cloud technologies, and DevOps**.
-- 🔬 Completed my bachelor's thesis on **ML-based visitor predictions and accessible data visualization**.
+- 🎓 Master of Science - Information Systems @ <a href="https://kit.edu">KIT</a> with focus on AI, Data, Entrepreneurship and Product Innovation
+- 🛠 Master@STAR @ <a href="https://sap.com">SAP SE</a> working in Business AI Product Management on Joule and Agents
+- 💻 Co-Founder & Product Lead @ <a href="https://olymplabs.io">Olymp Labs</a>
 
 ---
 
