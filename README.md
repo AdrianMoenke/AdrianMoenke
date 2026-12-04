@@ -25,7 +25,7 @@
 </p>
  
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Journal%20readers&color=8b1e1e&labelColor=3b2a1a&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=AdrianMoenke&label=Journal%20readers&color=8b1e1e&labelColor=3b2a1a&style=for-the-badge" alt="Profile views" />
 </p>
  
 <img src="https://capsule-render.vercel.app/api?type=rect&color=8b6b3d&height=2" width="100%" alt="" />
