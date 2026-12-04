@@ -5,9 +5,9 @@
 <p align="center"><em>Stay Curious. Question Everything.</em></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/adrian-moenke/"><img src="https://img.shields.io/badge/LINKEDIN-111827?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMUgxMXY2LjM3aDIuNzZ2LTMuNzRjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHYzLjc0SDE4LjVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di02LjM3SDUuNXY2LjM3aDIuNzdaIi8+PC9zdmc+&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/adrianmoenke"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="mailto:adrian@olymplabs.io"><img src="https://img.shields.io/badge/EMAIL-111827?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMCA0SDRjLTEuMSAwLTEuOTkuOS0xLjk5IDJMMiAxOGMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjZjMC0xLjEtLjktMi0yLTJtbTAgNC04IDUtOC01VjZsOCA1IDgtNVY4eiIvPjwvc3ZnPg==&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/adrian-moenke/"><img src="gemini-svg.svg" alt="LinkedIn"></a>
+  <a href="https://github.com/adrianmoenke"><img src="gemini-svg (1).svg" alt="GitHub"></a>
+  <a href="mailto:adrian@olymplabs.io"><img src="gemini-svg (2).svg" alt="Email"></a>
 </p>
 
 <p align="center">
