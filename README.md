@@ -1,13 +1,11 @@
 <!--
   Gravity Falls journal themed profile README
-  Put this file in a repo named exactly like your GitHub username (<username>/<username>).
-  Replace every YOUR_USERNAME below. Put bill-cipher.gif next to this README (or change the path).
-  Everything marked "mock" is placeholder content.
+  - Repo must be named exactly like your GitHub username (<username>/<username>)
+  - Replace every YOUR_USERNAME, and put giphy.gif next to this file
+  - Everything marked "mock" is placeholder content
 -->
  
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=3b2a1a&height=90&text=THIS%20JOURNAL%20BELONGS%20TO&fontColor=f4e4bc&fontSize=30&animation=fadeIn" alt="This journal belongs to" />
-</p>
+<br>
  
 <p align="center">
   <img src="giphy.gif" alt="Bill Cipher" width="260" />
@@ -15,12 +13,8 @@
  
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Caveat&size=34&pause=1000&color=C0392B&center=true&width=435&lines=Hello+there!+I'm+Adrian!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=700&size=36&pause=1200&color=3B2A1A&background=F4E4BC&center=true&vCenter=true&width=470&height=70&lines=Hello+there!+I'm+Adrian!;Welcome+to+my+journal.;Trust+no+one.+Especially+triangles." alt="Typing SVG" />
   </a>
-</p>
- 
-<p align="center">
-  <i>"Trust no one. Especially triangles."</i> 🔺
 </p>
  
 <p align="center">
@@ -30,7 +24,11 @@
   <a href="https://example.com"><img src="https://img.shields.io/badge/-Mystery%20Shack-8b1e1e?style=for-the-badge&logo=firefox&logoColor=f4e4bc" alt="Website" /></a>
 </p>
  
----
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Journal%20readers&color=8b1e1e&labelColor=3b2a1a&style=for-the-badge" alt="Profile views" />
+</p>
+ 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=8b6b3d&height=2" width="100%" alt="" />
  
 ## 📖 Entry #1: A little about me...
  
@@ -66,36 +64,40 @@ Right now I'm investigating **security tooling**, **knowledge graphs** and **thi
 </tr>
 </table>
  
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=8b6b3d&height=2" width="100%" alt="" />
  
 ## 🧪 Entry #2: Field notes (tech stack)
  
 <sub>*(mock: swap in your real stack)*</sub>
  
-```js
-const ADRIAN = {
-    habitat: ["Linux", "VS Code", "a very full terminal"],
-    languages: {
-        knowsWell:   ["Python", "SQL"],
-        getsByWith:  ["TypeScript", "Bash"],
-        studying:    ["Rust", "a bit of everything else"]
-    },
-    toolbox: {
-        backend:   ["FastAPI", "PostgreSQL", "Docker"],
-        frontend:  ["React", "Tailwind"],
-        security:  ["CodeQL", "Semgrep"],
-        data:      ["pandas", "SPARQL", "Neo4j"]
-    },
-    weakness: ["leaf blowers", "merge conflicts", "meetings that could have been an email"],
-    // ▲ ▼ ▲ ▼ ▲ ▼ the journal tells no lies
-};
-```
+**Languages**<br>
+<img src="https://img.shields.io/badge/-Python-f4e4bc?style=for-the-badge&logo=python&logoColor=3b2a1a" alt="Python" />
+<img src="https://img.shields.io/badge/-SQL-f4e4bc?style=for-the-badge&logo=postgresql&logoColor=3b2a1a" alt="SQL" />
+<img src="https://img.shields.io/badge/-TypeScript-f4e4bc?style=for-the-badge&logo=typescript&logoColor=3b2a1a" alt="TypeScript" />
+<img src="https://img.shields.io/badge/-Bash-f4e4bc?style=for-the-badge&logo=gnubash&logoColor=3b2a1a" alt="Bash" />
+<img src="https://img.shields.io/badge/-Rust%20(studying)-8b1e1e?style=for-the-badge&logo=rust&logoColor=f4e4bc" alt="Rust" />
  
----
+**Tools & frameworks**<br>
+<img src="https://img.shields.io/badge/-FastAPI-f4e4bc?style=for-the-badge&logo=fastapi&logoColor=3b2a1a" alt="FastAPI" />
+<img src="https://img.shields.io/badge/-React-f4e4bc?style=for-the-badge&logo=react&logoColor=3b2a1a" alt="React" />
+<img src="https://img.shields.io/badge/-Docker-f4e4bc?style=for-the-badge&logo=docker&logoColor=3b2a1a" alt="Docker" />
+<img src="https://img.shields.io/badge/-PostgreSQL-f4e4bc?style=for-the-badge&logo=postgresql&logoColor=3b2a1a" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/-Neo4j-f4e4bc?style=for-the-badge&logo=neo4j&logoColor=3b2a1a" alt="Neo4j" />
+<img src="https://img.shields.io/badge/-Linux-f4e4bc?style=for-the-badge&logo=linux&logoColor=3b2a1a" alt="Linux" />
+ 
+**Security & data**<br>
+<img src="https://img.shields.io/badge/-CodeQL-f4e4bc?style=for-the-badge&logo=github&logoColor=3b2a1a" alt="CodeQL" />
+<img src="https://img.shields.io/badge/-Semgrep-f4e4bc?style=for-the-badge&logo=semgrep&logoColor=3b2a1a" alt="Semgrep" />
+<img src="https://img.shields.io/badge/-pandas-f4e4bc?style=for-the-badge&logo=pandas&logoColor=3b2a1a" alt="pandas" />
+<img src="https://img.shields.io/badge/-SPARQL-f4e4bc?style=for-the-badge&logoColor=3b2a1a" alt="SPARQL" />
+ 
+> ✍️ *Weaknesses: leaf blowers, merge conflicts, meetings that could have been an email.*
+ 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=8b6b3d&height=2" width="100%" alt="" />
  
 ## 🦇 Entry #3: The Bestiary (projects)
  
-<sub>*(mock projects, replace with your own repos or use pinned cards)*</sub>
+<sub>*(mock projects, replace with your own repos)*</sub>
  
 | Creature | Danger | Habitat | Field notes |
 |:--|:--:|:--|:--|
@@ -106,11 +108,42 @@ const ADRIAN = {
 | 📓 **[Journal 3](https://github.com/YOUR_USERNAME/journal-3)** | ⚠️ | Python, SQLite, Markdown | Personal knowledge base that links notes, sources and half-formed theories. |
 | 🌲 **[Pine Tree Theme](https://github.com/YOUR_USERNAME/pine-tree-theme)** | ✅ | CSS, JSON | Editor theme in forest green, parchment and mystery red. Harmless. Probably. |
  
+<!-- Once you have real repos, pinned-style cards look like this:
+<a href="https://github.com/YOUR_USERNAME/REPO">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=REPO&bg_color=f4e4bc&title_color=8b1e1e&text_color=3b2a1a&icon_color=2e4a7d&border_color=8b6b3d" alt="REPO" />
+</a>
+-->
+ 
 > ✍️ *Several of these tried to "kidnap" my free weekends as an "offering to the queen". I fixed the bugs. Unsettling.*
  
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=8b6b3d&height=2" width="100%" alt="" />
  
-## 🔦 Entry #4: Currently investigating
+## 🏚️ Entry #4: Allies of the Mystery Shack (organizations)
+ 
+<sub>*(mock: link your real organizations)*</sub>
+ 
+<table>
+<tr>
+<td align="center" width="33%">
+  <a href="https://github.com/your-org-one"><b>🔦 Blacklight Labs</b></a><br>
+  <sub>Security tooling and experiments</sub>
+</td>
+<td align="center" width="33%">
+  <a href="https://github.com/your-org-two"><b>🌲 Pine Tree Press</b></a><br>
+  <sub>Open-source tools and themes</sub>
+</td>
+<td align="center" width="33%">
+  <a href="https://github.com/your-org-three"><b>📓 Journal Society</b></a><br>
+  <sub>Notes, research, knowledge graphs</sub>
+</td>
+</tr>
+</table>
+ 
+> ✍️ *My best work is often hidden in here. Don't tell Bill.*
+ 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=8b6b3d&height=2" width="100%" alt="" />
+ 
+## 🔭 Entry #5: Currently investigating
  
 - 🔭 **Working on:** Gnome Stack v2, bigger formations, fewer crashes
 - 🌱 **Learning:** Rust, because Bill Cipher dared me to
@@ -120,7 +153,7 @@ const ADRIAN = {
  
 <sub>✍️ *Do they ever need glasses??*</sub>
  
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=8b6b3d&height=2" width="100%" alt="" />
  
 ## ⚠️ WEAKNESS:
  
@@ -129,10 +162,10 @@ const ADRIAN = {
 </p>
  
 <p align="center">
-  <sub>*Almost lost a finger trying to grab the hat.*</sub>
+  <sub><i>Almost lost a finger trying to grab the hat.</i></sub>
 </p>
  
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=8b6b3d&height=2" width="100%" alt="" />
  
 ## 📊 Anomaly report (stats)
  
@@ -153,7 +186,20 @@ const ADRIAN = {
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=f4e4bc&color=8b1e1e&line=8b1e1e&point=3b2a1a&area=true&area_color=8b1e1e&hide_border=true&custom_title=Sightings%20Log" alt="Activity graph" />
 </p>
  
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=8b6b3d&height=2" width="100%" alt="" />
+ 
+## ☕ Support the research
+ 
+<sub>*(mock: link your real sponsor page)*</sub>
+ 
+Found something useful? You can keep the Mystery Shack's lights on:
+ 
+<p align="center">
+  <a href="https://github.com/sponsors/YOUR_USERNAME"><img src="https://img.shields.io/badge/-Sponsor%20me-8b1e1e?style=for-the-badge&logo=githubsponsors&logoColor=f4e4bc" alt="Sponsor" /></a>
+  <a href="https://ko-fi.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/-Buy%20me%20a%20coffee-f4e4bc?style=for-the-badge&logo=ko-fi&logoColor=3b2a1a" alt="Ko-fi" /></a>
+</p>
+ 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=8b6b3d&height=2" width="100%" alt="" />
  
 ## 🗝️ Hidden entry
  
