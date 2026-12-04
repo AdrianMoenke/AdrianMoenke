@@ -5,9 +5,9 @@
 <p align="center"><em>Stay Curious. Question Everything.</em></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/adrian-moenke/"><img src="gemini-svg.svg" alt="LinkedIn"></a>
-  <a href="https://github.com/adrianmoenke"><img src="gemini-svg (1).svg" alt="GitHub"></a>
-  <a href="mailto:adrian@olymplabs.io"><img src="gemini-svg (2).svg" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/adrian-moenke/"><img src="gemini-svg (3).svg" alt="LinkedIn"></a>
+  <a href="https://github.com/adrianmoenke"><img src="gemini-svg (4).svg" alt="GitHub"></a>
+  <a href="mailto:adrian@olymplabs.io"><img src="gemini-svg (5).svg" alt="Email"></a>
 </p>
 
 <p align="center">
