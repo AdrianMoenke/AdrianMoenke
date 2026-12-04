@@ -10,7 +10,7 @@
 </p>
  
 <p align="center">
-  <img src="bill-cipher.gif" alt="Bill Cipher" width="260" />
+  <img src="giphy.gif" alt="Bill Cipher" width="260" />
 </p>
  
 <p align="center">
