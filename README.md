@@ -13,7 +13,7 @@
  
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=700&size=36&pause=1200&color=3B2A1A&background=F4E4BC&center=true&vCenter=true&width=470&height=70&lines=Hello+there!+I'm+Adrian!;Welcome+to+my+journal.;Trust+no+one.+Especially+triangles." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=700&size=36&pause=1200&color=3B2A1A&background=F4E4BC&center=true&vCenter=true&width=470&height=70&lines=Hello+there!+I'm+Adrian!;Welcome+to+my+journal.;Stay+curious.+Question+everything." alt="Typing SVG" />
   </a>
 </p>
  
@@ -25,7 +25,7 @@
 </p>
  
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AdrianMoenke&label=Journal%20readers&color=8b1e1e&labelColor=3b2a1a&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Journal%20readers&color=8b1e1e&labelColor=3b2a1a&style=for-the-badge" alt="Profile views" />
 </p>
  
 <img src="https://capsule-render.vercel.app/api?type=rect&color=8b6b3d&height=2" width="100%" alt="" />
