@@ -17,20 +17,24 @@
 
 ---
 
-### 🔧 Tech Stack
+### 🚀 Projects
 
-![Python](https://img.shields.io/badge/Python-3c0663?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-4a0a77?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-5a108f?style=for-the-badge&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-6818a5?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-8b2fc9?style=for-the-badge&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-9b3bd5?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-ab51e3?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-bd68ee?style=for-the-badge&logo=flask&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-3c0663?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-5a108f?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-6818a5?style=for-the-badge&logo=git&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-bd68ee?style=for-the-badge&logo=tailwindcss&logoColor=white)
+#### Featured
+- ⚡ **[Project Alpha](https://github.com/AdrianMoenke/project-alpha)** — Short one-sentence pitch of what it solves and who it's for. `TypeScript` `FastAPI` `Docker`
+- 🧠 **[Project Beta](https://github.com/AdrianMoenke/project-beta)** — What it does, key outcome or model/pipeline focus. `Python` `PyTorch`
+- 🛠️ **[Project Gamma](https://github.com/AdrianMoenke/project-gamma)** — Developer tool or automation workflow in plain terms. `Go` `CLI`
+
+<details>
+<summary><b>📂 All Projects & Experiments (click to expand)</b></summary>
+<br/>
+
+| Web & Apps | AI & Data | Tools & DevOps |
+| :---: | :---: | :---: |
+| <a href="https://github.com/AdrianMoenke/farewise"><img src="https://img.shields.io/badge/%C2%A0%C2%A0%C2%A0%C2%A0Farewise%C2%A0%C2%A0%C2%A0%C2%A0-3c0663?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Farewise"></a> | <a href="https://github.com/AdrianMoenke/visitor-insights"><img src="https://img.shields.io/badge/VisitorInsights-6818a5?style=for-the-badge&logo=python&logoColor=white" alt="VisitorInsights"></a> | <a href="https://github.com/AdrianMoenke/timetrack"><img src="https://img.shields.io/badge/%C2%A0%C2%A0%C2%A0TimeTrack%C2%A0%C2%A0%C2%A0-ab51e3?style=for-the-badge&logo=docker&logoColor=white" alt="TimeTrack"></a> |
+| <a href="https://github.com/AdrianMoenke/basealign"><img src="https://img.shields.io/badge/%C2%A0%C2%A0%C2%A0BaseAlign%C2%A0%C2%A0%C2%A0-4a0a77?style=for-the-badge&logo=typescript&logoColor=white" alt="BaseAlign"></a> | <a href="https://github.com/AdrianMoenke/agent-lab"><img src="https://img.shields.io/badge/%C2%A0%C2%A0%C2%A0%C2%A0AgentLab%C2%A0%C2%A0%C2%A0%C2%A0-8b2fc9?style=for-the-badge&logo=fastapi&logoColor=white" alt="AgentLab"></a> | <a href="https://github.com/AdrianMoenke/dotfiles"><img src="https://img.shields.io/badge/%C2%A0%C2%A0%C2%A0%C2%A0Dotfiles%C2%A0%C2%A0%C2%A0%C2%A0-bd68ee?style=for-the-badge&logo=gnubash&logoColor=white" alt="Dotfiles"></a> |
+| <a href="https://github.com/AdrianMoenke/portfolio"><img src="https://img.shields.io/badge/%C2%A0%C2%A0%C2%A0Portfolio%C2%A0%C2%A0%C2%A0-5a108f?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio"></a> | <a href="https://github.com/AdrianMoenke/ml-pipeline"><img src="https://img.shields.io/badge/%C2%A0%C2%A0ML_Pipeline%C2%A0%C2%A0-9b3bd5?style=for-the-badge&logo=pytorch&logoColor=white" alt="ML Pipeline"></a> | |
+
+</details>
 
 ---
 
