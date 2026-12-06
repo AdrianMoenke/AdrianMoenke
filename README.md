@@ -20,7 +20,7 @@
 
 #### Featured
 - ⚡ **[Balkan-Trillers](https://github.com/Sarudo124/balkan_trillers)** — Transformer built from scratch to recognize balkan music.
-- 🧠 **[AMA-KBQA-GA](https://github.com/AdrianMoenke/project-beta)** — Making a graph-agnostic framework to deterministically query any RDF knowledge graph.
+- 🧠 **[GA-AMA-KBQA](https://github.com/AdrianMoenke/GA-AMA-KBQA)** — Making a graph-agnostic framework to deterministically query any RDF knowledge graph.
 - 🛠️ **[ADHD Zebra](https://github.com/AdrianMoenke/project-gamma)** — Human-Centered AI system for clinicians to classify whether someone has ADHD or not.
 
 <details>
