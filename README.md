@@ -37,7 +37,7 @@
   <tbody>
     <tr>
       <td align="center"><a href="https://github.com/KIT-TVA/Family-Based-CodeQL"><img src="https://img.shields.io/badge/Q--Family-1f56c4?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Q-Family"></a></td>
-      <td align="center"><a href="https://github.com/AdrianMoenke/designing-interactive-systems"><img src="https://img.shields.io/badge/Yello%20AI-1f56c4?style=for-the-badge&logo=figma&logoColor=white" alt="Yello AI"></a></td>
+      <td align="center"><a href="https://github.com/AdrianMoenke/DIS-Yello-AI"><img src="https://img.shields.io/badge/Yello%20AI-1f56c4?style=for-the-badge&logo=figma&logoColor=white" alt="Yello AI"></a></td>
     </tr>
     <tr>
       <td align="center"><a href="https://github.com/AdrianMoenke/knowledge-graphs-seminar"><img src="https://img.shields.io/badge/GRASP%20Review-1f56c4?style=for-the-badge&logo=graphql&logoColor=white" alt="GRASP Review"></a></td>
