@@ -19,7 +19,7 @@
 ### 🚀 Projects
 
 #### Featured
-- ⚡ **[Balkan-Trills](https://github.com/AdrianMoenke/project-alpha)** — Transformer built from scratch to recognize balkan music.
+- ⚡ **[Balkan-Trillers](https://github.com/Sarudo124/balkan_trillers)** — Transformer built from scratch to recognize balkan music.
 - 🧠 **[AMA-KBQA-GA](https://github.com/AdrianMoenke/project-beta)** — Making a graph-agnostic framework to deterministically query any RDF knowledge graph.
 - 🛠️ **[ADHD Zebra](https://github.com/AdrianMoenke/project-gamma)** — Human-Centered AI system for clinicians to classify whether someone has ADHD or not.
 
@@ -36,16 +36,16 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="https://github.com/AdrianMoenke/advanced-software-development-tools"><img src="https://img.shields.io/badge/Q--Family-1f56c4?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Q-Family"></a></td>
+      <td align="center"><a href="https://github.com/KIT-TVA/Family-Based-CodeQL"><img src="https://img.shields.io/badge/Q--Family-1f56c4?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Q-Family"></a></td>
       <td align="center"><a href="https://github.com/AdrianMoenke/designing-interactive-systems"><img src="https://img.shields.io/badge/Yello%20AI-1f56c4?style=for-the-badge&logo=figma&logoColor=white" alt="Yello AI"></a></td>
     </tr>
     <tr>
       <td align="center"><a href="https://github.com/AdrianMoenke/knowledge-graphs-seminar"><img src="https://img.shields.io/badge/GRASP%20Review-1f56c4?style=for-the-badge&logo=graphql&logoColor=white" alt="GRASP Review"></a></td>
-      <td align="center"><a href="https://github.com/AdrianMoenke/engineering-interactive-systems"><img src="https://img.shields.io/badge/VisualVest%20App-1f56c4?style=for-the-badge&logo=vitest&logoColor=white" alt="VisualVest App"></a></td>
+      <td align="center"><a href="https://github.com/KIT-EIS"><img src="https://img.shields.io/badge/VisualVest%20App-1f56c4?style=for-the-badge&logo=vitest&logoColor=white" alt="VisualVest App"></a></td>
     </tr>
     <tr>
       <td>&nbsp;</td>
-      <td align="center"><a href="https://github.com/AdrianMoenke/wearable-computing"><img src="https://img.shields.io/badge/EarFit-1f56c4?style=for-the-badge&logo=1001tracklists&logoColor=white" alt="EarFit"></a></td>
+      <td align="center"><a href="https://github.com/philgenb/openearable-activity-tracker"><img src="https://img.shields.io/badge/EarFit-1f56c4?style=for-the-badge&logo=1001tracklists&logoColor=white" alt="EarFit"></a></td>
     </tr>
   </tbody>
 </table>
