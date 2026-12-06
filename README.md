@@ -1,11 +1,11 @@
-<h1 align="center">Hello there! I'm Adrian! <img width="70px" src="bill-cipher.gif" alt="Bill Cipher"></h1>
+<h1 align="center">Hello there! I'm Adrian! <img width="70px" src="assets/bill-cipher.gif" alt="Bill Cipher"></h1>
 
 <p align="center"><em>Stay Curious. Question Everything.</em></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/adrian-moenke/"><img src="gemini-svg (3).svg" alt="LinkedIn"></a>
-  <a href="https://github.com/adrianmoenke"><img src="gemini-svg (4).svg" alt="GitHub"></a>
-  <a href="mailto:adrian@olymplabs.io"><img src="gemini-svg (5).svg" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/adrian-moenke/"><img src="assets/linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://github.com/adrianmoenke"><img src="assets/github.svg" alt="GitHub"></a>
+  <a href="mailto:adrian@olymplabs.io"><img src="assets/email.svg" alt="Email"></a>
 </p>
 
 ---
